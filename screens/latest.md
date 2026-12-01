@@ -1,15 +1,27 @@
 # screens: success
 
-- commit: 0699f5dd5ffd9c7b602e6d95b832dc1f03ecd881
+- commit: e2235696b8029782487782b447226e28105df1a2
 - ref: main
-- run: https://github.com/d-plenty/plenty-notes/actions/runs/46763553274
-- time: 2026-12-01T22:59:17Z
+- run: https://github.com/d-plenty/plenty-notes/actions/runs/46766132191
+- time: 2026-12-01T23:13:44Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1049:62 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1049:65 'static field CONTENT_ITEM_TYPE: String' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1050:47 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1051:47 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1051:50 'static field PROTOCOL: String' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1052:47 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1052:50 'static field CUSTOM_PROTOCOL: String' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1182:50 'static fun getBitmap(p0: ContentResolver!, p1: Uri!): Bitmap!' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1342:62 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1342:65 'static field CONTENT_ITEM_TYPE: String' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1343:47 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1344:47 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1344:50 'static field PROTOCOL: String' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1345:47 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1345:50 'static field CUSTOM_PROTOCOL: String' is deprecated. Deprecated in Java.
@@ -68,7 +80,7 @@ w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/ma
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796165340788.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796166266985.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-notes/plenty-notes/build/reports/problems/problems-report.html
 
@@ -78,7 +90,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 2m 15s
+BUILD SUCCESSFUL in 2m 18s
 62 actionable tasks: 62 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 
@@ -101,18 +113,6 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 - Settings > Move your data > From a file: opened another app (com.google.android.documentsui)
 - Settings > Move your data > About From a file: opened a new screen or dialog
 - Settings > Move your data > Scan another phone's code: opened a new screen or dialog
-- Settings > Move your data > About Scan another phone's code: opened a new screen or dialog
-- Settings > About Move your data: opened a new screen or dialog
-- Settings > Recycle bin: opened a new screen or dialog
-- Settings > Recycle bin > Sort: opened a new screen or dialog
-- Settings > Recycle bin > Settings: opened a new screen or dialog
-- Settings > Recycle bin > Search notes and #tags: **nothing happened**
-- Settings > Recycle bin > All: **nothing happened**
-- Settings > Recycle bin > Pinned: opened a new screen or dialog
-- Settings > Recycle bin > New note: opened a new screen or dialog
-- Settings > Recycle bin > Notes, tab 1 of 3: opened a new screen or dialog
-- Settings > Recycle bin > Folders, tab 2 of 3: opened a new screen or dialog
-- Settings > Recycle bin > Tags, tab 3 of 3: opened a new screen or dialog
 
 ## dark
 
@@ -129,5 +129,5 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 
 ## The icon on the home screen
 
-2 problems
+0 problems
 ```

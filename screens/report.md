@@ -20,20 +20,20 @@ light: first open 3
 ![light: first open 4](shots/004-light-first-open-4.png)  
 light: first open 4
 
-![light: main screen](shots/005-light-main-screen.png)  
+![light: first open 5](shots/005-light-first-open-5.png)  
+light: first open 5
+
+![light: first open 6](shots/006-light-first-open-6.png)  
+light: first open 6
+
+![light: main screen](shots/007-light-main-screen.png)  
 light: main screen
 
-![light: tab New note](shots/006-light-tab-new-note.png)  
-light: tab New note
+![light: tab Start fresh](shots/008-light-tab-start-fresh.png)  
+light: tab Start fresh
 
-![light: tab Notes, tab 1 of 3](shots/007-light-tab-notes-tab-1-of-3.png)  
-light: tab Notes, tab 1 of 3
-
-![light: tab Folders, tab 2 of 3](shots/008-light-tab-folders-tab-2-of-3.png)  
-light: tab Folders, tab 2 of 3
-
-![light: tab Tags, tab 3 of 3](shots/009-light-tab-tags-tab-3-of-3.png)  
-light: tab Tags, tab 3 of 3
+![light: tab Bring in a backup](shots/009-light-tab-bring-in-a-backup.png)  
+light: tab Bring in a backup
 
 ![light: settings](shots/010-light-settings.png)  
 light: settings

@@ -1,9 +1,9 @@
 # screens: success
 
-- commit: 4b37adbf12f1ba627b00d993c59c71468cccd0dd
+- commit: 17e9b816b5971bec0b54a143ecf2581532f5385e
 - ref: main
-- run: https://github.com/d-plenty/plenty-notes/actions/runs/47056720677
-- time: 2026-12-03T07:33:03Z
+- run: https://github.com/d-plenty/plenty-notes/actions/runs/47083073498
+- time: 2026-12-03T10:18:29Z
 
 ## Errors
 ```
@@ -83,7 +83,7 @@ w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/ma
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796282289965.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796292539546.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-notes/plenty-notes/build/reports/problems/problems-report.html
 
@@ -93,7 +93,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 1m 40s
+BUILD SUCCESSFUL in 2m 27s
 62 actionable tasks: 62 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 
@@ -108,12 +108,12 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 - Settings > Backups: opened a new screen or dialog
 - Settings > Your data: opened a new screen or dialog
 - Settings > Recycle bin: opened a new screen or dialog
-- Settings > Recycle bin > Sort: opened a new screen or dialog
 - Settings > Recycle bin > Settings: opened a new screen or dialog
 - Settings > Recycle bin > Search notes and #tags: **nothing happened**
-- Settings > Recycle bin > All: **nothing happened**
-- Settings > Recycle bin > Pinned: opened a new screen or dialog
-- Settings > Recycle bin > New note: opened a new screen or dialog
+- Settings > Recycle bin > New note: **nothing happened**
+- Settings > Recycle bin > Notes, tab 1 of 3: opened a new screen or dialog
+- Settings > Recycle bin > Folders, tab 2 of 3: opened a new screen or dialog
+- Settings > Recycle bin > Tags, tab 3 of 3: **nothing happened**
 
 ## dark
 
@@ -129,5 +129,5 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 
 ## The icon on the home screen
 
-2 problems
+3 problems
 ```

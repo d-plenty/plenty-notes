@@ -1,41 +1,15 @@
-# household: cancelled
+# household: success
 
-- commit: c112626f289da7adebf97804946282f81737350a
+- commit: 41e66c3e307b3962cc487d9b7ec4f707634cdcf4
 - ref: main
-- run: https://github.com/d-plenty/plenty-notes/actions/runs/47114533315
-- time: 2026-12-03T13:30:27Z
+- run: https://github.com/d-plenty/plenty-notes/actions/runs/47116406236
+- time: 2026-12-03T13:42:54Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/Context.kt:1076:38 'fun getRealSize(p0: Point!): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/Drawable.kt:9:54 'fun setColorFilter(p0: Int, p1: PorterDuff.Mode): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/ExifInterface.kt:30:23 'static field TAG_ISO_SPEED_RATINGS: String' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/ExifInterface.kt:75:23 'static field TAG_ISO_SPEED_RATINGS: String' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/ExifInterface.kt:116:32 'static field TAG_ISO_SPEED_RATINGS: String' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/ExifInterface.kt:132:24 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'Date?'.
-w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/Long.kt:53:16 'constructor(): Time' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/Long.kt:54:10 'fun set(p0: Long): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/Long.kt:56:25 'field year: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/Long.kt:57:10 'fun set(p0: Long): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/Long.kt:59:30 'field year: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/Resources.kt:11:20 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/Resources.kt:20:125 'fun getColor(p0: Int): Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/Resources.kt:23:20 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/String.kt:123:37 'enum entry WEBP: Bitmap.CompressFormat' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/String.kt:336:55 Redundant call of conversion method.
-w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/TabLayout.kt:8:5 'fun setOnTabSelectedListener(p0: TabLayout.OnTabSelectedListener?): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/View.kt:55:29 'static field FLAG_IGNORE_GLOBAL_SETTING: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/View.kt:68:19 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/View.kt:70:19 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/Constants.kt:665:48 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/Constants.kt:699:62 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/Constants.kt:699:65 'static field PROTOCOL_SKYPE: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:407:29 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:408:29 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:408:32 'static field PROTOCOL: String' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:409:29 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:409:32 'static field CUSTOM_PROTOCOL: String' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:413:69 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
@@ -117,7 +91,7 @@ w: file:///home/runner/work/plenty-notes/plenty-notes/plenty-apps/commons/src/ma
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796304212793.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796304741362.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-notes/plenty-notes/build/reports/problems/problems-report.html
 
@@ -127,7 +101,33 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 1m 57s
+BUILD SUCCESSFUL in 2m 22s
 62 actionable tasks: 62 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
+
+## light
+
+- joined the test household (light)
+- light: tab Notes, tab 1 of 3: opened Wi-Fi and alarm codes. Wi-Fi · Testers-Home / correct-horse. Household. 1 minute ago
+- light: tab Folders, tab 2 of 3: opened Your notes are plain .md files in Inside Plenty Notes. Open them in any app, on any computer.. Change folder
+- Settings > Notes folder, Inside Plenty Notes: opened a new screen or dialog
+- Settings > Make it yours: opened a new screen or dialog
+- Settings > Accessibility: opened a new screen or dialog
+- Settings > Language and region: opened a new screen or dialog
+- Settings > Plenty Connect: opened a new screen or dialog
+- Settings > Accounts and sync: opened a new screen or dialog
+- Settings > Backups: opened a new screen or dialog
+- Settings > Your data: opened a new screen or dialog
+- Settings > Recycle bin: opened a new screen or dialog
+- Settings > Recycle bin > Settings: opened a new screen or dialog
+- Settings > Recycle bin > Settings > Notes folder, Inside Plenty Notes: opened a new screen or dialog
+- Settings > Recycle bin > Settings > Make it yours: opened a new screen or dialog
+- Settings > Recycle bin > Settings > Accessibility: opened a new screen or dialog
+- Settings > Recycle bin > Settings > Language and region: opened a new screen or dialog
+- Settings > Recycle bin > Settings > Plenty Connect: opened a new screen or dialog
+- Settings > Recycle bin > Settings > Accounts and sync: opened a new screen or dialog
+- Settings > Recycle bin > Settings > Backups: opened a new screen or dialog
+- Settings > Recycle bin > Settings > Your data: opened a new screen or dialog
+- Settings > Recycle bin > Settings > Recycle bin: opened a new screen or dialog
+0 problems
 ```

@@ -2,7 +2,9 @@
 
 ## Problems
 
-None found.
+- Nothing happened after tapping **Settings > Recycle bin > Search notes and #tags**
+- Nothing happened after tapping **Settings > Recycle bin > New note**
+- Nothing happened after tapping **Settings > Recycle bin > Tags, tab 3 of 3**
 
 ## light
 
@@ -19,62 +21,172 @@ light: first open 3
 ![light: first open 4](shots/004-light-first-open-4.png)  
 light: first open 4
 
-![light: first open 5](shots/005-light-first-open-5.png)  
-light: first open 5
-
-![light: first open 6](shots/006-light-first-open-6.png)  
-light: first open 6
-
-![light: main screen](shots/007-light-main-screen.png)  
+![light: main screen](shots/005-light-main-screen.png)  
 light: main screen
 
-![light: tab Let's start](shots/008-light-tab-let-s-start.png)  
-light: tab Let's start
+![light: tab New note](shots/006-light-tab-new-note.png)  
+light: tab New note
 
-![light: settings](shots/009-light-settings.png)  
+![light: tab Notes, tab 1 of 3](shots/007-light-tab-notes-tab-1-of-3.png)  
+light: tab Notes, tab 1 of 3
+
+![light: tab Folders, tab 2 of 3](shots/008-light-tab-folders-tab-2-of-3.png)  
+light: tab Folders, tab 2 of 3
+
+![light: tab Tags, tab 3 of 3](shots/009-light-tab-tags-tab-3-of-3.png)  
+light: tab Tags, tab 3 of 3
+
+![light: settings](shots/010-light-settings.png)  
 light: settings
 
-- Settings > Notes folder, Inside Plenty Notes: opened another app (com.google.android.apps.nexuslauncher)
+![Settings > Notes folder, Inside Plenty Notes](shots/011-settings-notes-folder-inside-plenty-notes.png)  
+Settings > Notes folder, Inside Plenty Notes
+
+- Settings > Notes folder, Inside Plenty Notes: opened a new screen or dialog
+
+![Settings > Make it yours](shots/012-settings-make-it-yours.png)  
+Settings > Make it yours
+
+- Settings > Make it yours: opened a new screen or dialog
+
+![Settings > Accessibility](shots/013-settings-accessibility.png)  
+Settings > Accessibility
+
+- Settings > Accessibility: opened a new screen or dialog
+
+![Settings > Language and region](shots/014-settings-language-and-region.png)  
+Settings > Language and region
+
+- Settings > Language and region: opened a new screen or dialog
+
+![Settings > Plenty Connect](shots/015-settings-plenty-connect.png)  
+Settings > Plenty Connect
+
+- Settings > Plenty Connect: opened a new screen or dialog
+
+![Settings > Accounts and sync](shots/016-settings-accounts-and-sync.png)  
+Settings > Accounts and sync
+
+- Settings > Accounts and sync: opened a new screen or dialog
+
+![Settings > Backups](shots/017-settings-backups.png)  
+Settings > Backups
+
+- Settings > Backups: opened a new screen or dialog
+
+![Settings > Your data](shots/018-settings-your-data.png)  
+Settings > Your data
+
+- Settings > Your data: opened a new screen or dialog
+
+![Settings > Recycle bin](shots/019-settings-recycle-bin.png)  
+Settings > Recycle bin
+
+- Settings > Recycle bin: opened a new screen or dialog
+
+![Settings > Recycle bin > Settings](shots/020-settings-recycle-bin-settings.png)  
+Settings > Recycle bin > Settings
+
+- Settings > Recycle bin > Settings: opened a new screen or dialog
+
+- Settings > Recycle bin > Search notes and #tags: **nothing happened**
+
+- Settings > Recycle bin > New note: **nothing happened**
+
+![Settings > Recycle bin > Notes, tab 1 of 3](shots/021-settings-recycle-bin-notes-tab-1-of-3.png)  
+Settings > Recycle bin > Notes, tab 1 of 3
+
+- Settings > Recycle bin > Notes, tab 1 of 3: opened a new screen or dialog
+
+![Settings > Recycle bin > Folders, tab 2 of 3](shots/022-settings-recycle-bin-folders-tab-2-of-3.png)  
+Settings > Recycle bin > Folders, tab 2 of 3
+
+- Settings > Recycle bin > Folders, tab 2 of 3: opened a new screen or dialog
+
+- Settings > Recycle bin > Tags, tab 3 of 3: **nothing happened**
 
 
 ## dark
 
 
-![dark: first open 1](shots/010-dark-first-open-1.png)  
+![dark: first open 1](shots/023-dark-first-open-1.png)  
 dark: first open 1
 
-![dark: first open 2](shots/011-dark-first-open-2.png)  
+![dark: first open 2](shots/024-dark-first-open-2.png)  
 dark: first open 2
 
-![dark: first open 3](shots/012-dark-first-open-3.png)  
+![dark: first open 3](shots/025-dark-first-open-3.png)  
 dark: first open 3
 
-![dark: first open 4](shots/013-dark-first-open-4.png)  
+![dark: first open 4](shots/026-dark-first-open-4.png)  
 dark: first open 4
 
-![dark: main screen](shots/014-dark-main-screen.png)  
+![dark: main screen](shots/027-dark-main-screen.png)  
 dark: main screen
 
-![dark: tab New note](shots/015-dark-tab-new-note.png)  
+![dark: tab New note](shots/028-dark-tab-new-note.png)  
 dark: tab New note
 
-![dark: tab Notes, tab 1 of 3](shots/016-dark-tab-notes-tab-1-of-3.png)  
+![dark: tab Notes, tab 1 of 3](shots/029-dark-tab-notes-tab-1-of-3.png)  
 dark: tab Notes, tab 1 of 3
 
-![dark: tab Folders, tab 2 of 3](shots/017-dark-tab-folders-tab-2-of-3.png)  
+![dark: tab Folders, tab 2 of 3](shots/030-dark-tab-folders-tab-2-of-3.png)  
 dark: tab Folders, tab 2 of 3
 
-![dark: tab Tags, tab 3 of 3](shots/018-dark-tab-tags-tab-3-of-3.png)  
+![dark: tab Tags, tab 3 of 3](shots/031-dark-tab-tags-tab-3-of-3.png)  
 dark: tab Tags, tab 3 of 3
 
-![dark: settings](shots/019-dark-settings.png)  
+![dark: settings](shots/032-dark-settings.png)  
 dark: settings
 
-- Settings > Notes folder, Inside Plenty Notes: opened another app (com.google.android.apps.nexuslauncher)
+![Settings > Notes folder, Inside Plenty Notes](shots/033-settings-notes-folder-inside-plenty-notes.png)  
+Settings > Notes folder, Inside Plenty Notes
+
+- Settings > Notes folder, Inside Plenty Notes: opened a new screen or dialog
+
+![Settings > Make it yours](shots/034-settings-make-it-yours.png)  
+Settings > Make it yours
+
+- Settings > Make it yours: opened a new screen or dialog
+
+![Settings > Accessibility](shots/035-settings-accessibility.png)  
+Settings > Accessibility
+
+- Settings > Accessibility: opened a new screen or dialog
+
+![Settings > Language and region](shots/036-settings-language-and-region.png)  
+Settings > Language and region
+
+- Settings > Language and region: opened a new screen or dialog
+
+![Settings > Plenty Connect](shots/037-settings-plenty-connect.png)  
+Settings > Plenty Connect
+
+- Settings > Plenty Connect: opened a new screen or dialog
+
+![Settings > Accounts and sync](shots/038-settings-accounts-and-sync.png)  
+Settings > Accounts and sync
+
+- Settings > Accounts and sync: opened a new screen or dialog
+
+![Settings > Backups](shots/039-settings-backups.png)  
+Settings > Backups
+
+- Settings > Backups: opened a new screen or dialog
+
+![Settings > Your data](shots/040-settings-your-data.png)  
+Settings > Your data
+
+- Settings > Your data: opened a new screen or dialog
+
+![Settings > Recycle bin](shots/041-settings-recycle-bin.png)  
+Settings > Recycle bin
+
+- Settings > Recycle bin: opened a new screen or dialog
 
 
 ## The icon on the home screen
 
 
-![app drawer](shots/020-app-drawer.png)  
+![app drawer](shots/042-app-drawer.png)  
 app drawer

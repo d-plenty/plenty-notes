@@ -1,4 +1,4 @@
-# Screen check: family.plenty.notes.debug
+# Screen check: org.plentysoftware.notes.debug
 
 ## Problems
 

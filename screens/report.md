@@ -69,20 +69,20 @@ Settings > Plenty Connect
 
 - Settings > Plenty Connect: opened a new screen or dialog
 
-![Settings > Accounts and sync](shots/017-settings-accounts-and-sync.png)  
-Settings > Accounts and sync
+![Settings > Other ways to sync, Inside Plenty Notes](shots/017-settings-other-ways-to-sync-inside-plenty-notes.png)  
+Settings > Other ways to sync, Inside Plenty Notes
 
-- Settings > Accounts and sync: opened a new screen or dialog
+- Settings > Other ways to sync, Inside Plenty Notes: opened a new screen or dialog
 
-![Settings > Backups](shots/018-settings-backups.png)  
-Settings > Backups
-
-- Settings > Backups: opened a new screen or dialog
-
-![Settings > Your data](shots/019-settings-your-data.png)  
+![Settings > Your data](shots/018-settings-your-data.png)  
 Settings > Your data
 
 - Settings > Your data: opened a new screen or dialog
+
+![Settings > Backups](shots/019-settings-backups.png)  
+Settings > Backups
+
+- Settings > Backups: opened a new screen or dialog
 
 ![Settings > Recycle bin](shots/020-settings-recycle-bin.png)  
 Settings > Recycle bin
@@ -174,20 +174,20 @@ Settings > Plenty Connect
 
 - Settings > Plenty Connect: opened a new screen or dialog
 
-![Settings > Accounts and sync](shots/040-settings-accounts-and-sync.png)  
-Settings > Accounts and sync
+![Settings > Other ways to sync, Inside Plenty Notes](shots/040-settings-other-ways-to-sync-inside-plenty-notes.png)  
+Settings > Other ways to sync, Inside Plenty Notes
 
-- Settings > Accounts and sync: opened a new screen or dialog
+- Settings > Other ways to sync, Inside Plenty Notes: opened a new screen or dialog
 
-![Settings > Backups](shots/041-settings-backups.png)  
-Settings > Backups
-
-- Settings > Backups: opened a new screen or dialog
-
-![Settings > Your data](shots/042-settings-your-data.png)  
+![Settings > Your data](shots/041-settings-your-data.png)  
 Settings > Your data
 
 - Settings > Your data: opened a new screen or dialog
+
+![Settings > Backups](shots/042-settings-backups.png)  
+Settings > Backups
+
+- Settings > Backups: opened a new screen or dialog
 
 ![Settings > Recycle bin](shots/043-settings-recycle-bin.png)  
 Settings > Recycle bin

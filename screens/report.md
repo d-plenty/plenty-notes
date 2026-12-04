@@ -2,7 +2,7 @@
 
 ## Problems
 
-None found.
+- Nothing happened after tapping **Settings > Help**
 
 ## light
 
@@ -208,7 +208,7 @@ Settings > Advanced
 
 - Settings > Advanced: opened a new screen or dialog
 
-- Settings > Help: opened another app (com.android.chrome)
+- Settings > Help: **nothing happened**
 
 ![Settings > About](shots/048-settings-about.png)  
 Settings > About

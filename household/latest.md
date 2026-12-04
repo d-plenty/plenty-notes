@@ -1,9 +1,9 @@
 # household: success
 
-- commit: 759dfeb82c3bf64008584b07bee804d84c1dfa25
+- commit: d289eda9b0fa4fe01ccf33b77233726040f3ea0d
 - ref: main
-- run: https://github.com/plentysoftware/plenty-notes/actions/runs/47278239399
-- time: 2026-12-04T06:15:43Z
+- run: https://github.com/plentysoftware/plenty-notes/actions/runs/47339437960
+- time: 2026-12-04T13:18:12Z
 
 ## Errors
 ```
@@ -55,8 +55,8 @@ w: file:///home/runner/work/plenty-notes/plenty-notes/.household/plenty-connect/
 w: file:///home/runner/work/plenty-notes/plenty-notes/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/ColourDialog.kt:55:13 'lateinit' is unnecessary: definitely initialized in constructors.
 w: file:///home/runner/work/plenty-notes/plenty-notes/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/ColourDialog.kt:56:13 'lateinit' is unnecessary: definitely initialized in constructors.
 w: file:///home/runner/work/plenty-notes/plenty-notes/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/ColourDialog.kt:57:13 'lateinit' is unnecessary: definitely initialized in constructors.
-w: file:///home/runner/work/plenty-notes/plenty-notes/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/PlentySettingsScreen.kt:402:30 'var isChecked: Boolean' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-notes/plenty-notes/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/ui/PlentyUi.kt:345:30 'var isChecked: Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-notes/plenty-notes/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/PlentySettingsScreen.kt:433:30 'var isChecked: Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-notes/plenty-notes/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/ui/PlentyUi.kt:356:30 'var isChecked: Boolean' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-notes/plenty-notes/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:155:16 'var statusBarColor: Int' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-notes/plenty-notes/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:156:16 'var navigationBarColor: Int' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-notes/plenty-notes/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:344:20 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
@@ -80,7 +80,7 @@ w: file:///home/runner/work/plenty-notes/plenty-notes/.household/plenty-connect/
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796364286840.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796389556572.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-notes/plenty-notes/.household/plenty-connect/android/build/reports/problems/problems-report.html
 
@@ -90,14 +90,14 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 1m 40s
+BUILD SUCCESSFUL in 2m 16s
 62 actionable tasks: 62 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
-/home/runner/work/plenty-notes/plenty-notes/.household/plenty-apps/tools/screens.py:478: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+/home/runner/work/plenty-notes/plenty-notes/.household/plenty-apps/tools/screens.py:505: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
   n = find(name, clickable_only=True) or n
-/home/runner/work/plenty-notes/plenty-notes/.household/plenty-apps/tools/screens.py:478: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+/home/runner/work/plenty-notes/plenty-notes/.household/plenty-apps/tools/screens.py:505: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
   n = find(name, clickable_only=True) or n
-/home/runner/work/plenty-notes/plenty-notes/.household/plenty-apps/tools/screens.py:478: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+/home/runner/work/plenty-notes/plenty-notes/.household/plenty-apps/tools/screens.py:505: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
   n = find(name, clickable_only=True) or n
 Screen: normal, 1080x2400
 
@@ -107,7 +107,7 @@ Screen: normal, 1080x2400
 
 ## light
 
-- light: tab Notes, tab 1 of 3: opened Wi-Fi and alarm codes. Wi-Fi · Testers-Home / correct-horse. Household. just now
+- light: tab Notes, tab 1 of 3: opened Holiday ideas. Noosa · Stradbroke. From Sam. just now
 - light: tab Folders, tab 2 of 3: opened Your notes are plain .md files kept inside Plenty Notes. Pick a folder of your own to open them in other apps or on a computer.. Change folder
 - Settings > Notes folder, Inside Plenty Notes: opened a new screen or dialog
 - Settings > Make it yours: opened a new screen or dialog
@@ -126,8 +126,8 @@ Screen: normal, 1080x2400
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_v3INjJaw.", "removed", null], ["Work phone", "dev_qOpSZOg5.", "on", null], ["Google sdk_gphone64_x86_64", "dev_GlZKgpmQ.", "on", null]], "records": {"notes": {"dev_GlZKgpmQ.": 1, "dev_qOpSZOg5.": 1}}}
-- uninstalled and installed again: {"devices": [["Old Pixel", "dev_v3INjJaw.", "removed", null], ["Work phone", "dev_qOpSZOg5.", "on", null], ["Google sdk_gphone64_x86_64", "dev_GlZKgpmQ.", "removed", "dev_0iznyU71idrM"], ["Google sdk_gphone64_x86_64", "dev_0iznyU71.", "on", null]], "records": {"notes": {"dev_0iznyU71.": 1, "dev_qOpSZOg5.": 1}}}
-- left and joined again: {"devices": [["Old Pixel", "dev_v3INjJaw.", "removed", null], ["Work phone", "dev_qOpSZOg5.", "on", null], ["Google sdk_gphone64_x86_64", "dev_GlZKgpmQ.", "removed", "dev_0iznyU71idrM"], ["Google sdk_gphone64_x86_64", "dev_0iznyU71.", "on", null]], "records": {"notes": {"dev_0iznyU71.": 1, "dev_qOpSZOg5.": 1}}}
+- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_DBWYIL10.", "removed", null], ["Work phone", "dev_W37PfhjT.", "on", null], ["Google sdk_gphone64_x86_64", "dev_bLHgA55h.", "on", null]], "records": {"notes": {"dev_W37PfhjT.": 1, "dev_bLHgA55h.": 1}}}
+- uninstalled and installed again: {"devices": [["Old Pixel", "dev_DBWYIL10.", "removed", null], ["Work phone", "dev_W37PfhjT.", "on", null], ["Google sdk_gphone64_x86_64", "dev_bLHgA55h.", "removed", "dev_6t5tlakIujBi"], ["Google sdk_gphone64_x86_64", "dev_6t5tlakI.", "on", null]], "records": {"notes": {"dev_6t5tlakI.": 1, "dev_W37PfhjT.": 1}}}
+- left and joined again: {"devices": [["Old Pixel", "dev_DBWYIL10.", "removed", null], ["Work phone", "dev_W37PfhjT.", "on", null], ["Google sdk_gphone64_x86_64", "dev_bLHgA55h.", "removed", "dev_6t5tlakIujBi"], ["Google sdk_gphone64_x86_64", "dev_6t5tlakI.", "on", null]], "records": {"notes": {"dev_6t5tlakI.": 1, "dev_W37PfhjT.": 1}}}
 0 problems
 ```

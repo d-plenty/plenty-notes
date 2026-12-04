@@ -1,15 +1,16 @@
 # household-release: success
 
-- commit: 057ed42ad5ef4e9b5c1952e772e9a7a707d80f06
+- commit: d39d57ef644ebbf6de0ac26d4d11da8a60d93f43
 - ref: main
-- run: https://github.com/plentysoftware/plenty-notes/actions/runs/47237846191
-- time: 2026-12-04T01:02:19Z
+- run: https://github.com/plentysoftware/plenty-notes/actions/runs/47242813054
+- time: 2026-12-04T01:57:38Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+w: file:///home/runner/work/plenty-notes/plenty-notes/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1345:47 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-notes/plenty-notes/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1345:50 'static field CUSTOM_PROTOCOL: String' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-notes/plenty-notes/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/Converters.kt:41:34 Condition is always 'false'.
 w: file:///home/runner/work/plenty-notes/plenty-notes/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/LocalContactsHelper.kt:21:97 Unchecked cast of 'MutableList<Contact?>' to 'ArrayList<Contact>'.
@@ -68,8 +69,8 @@ w: file:///home/runner/work/plenty-notes/plenty-notes/.household/plenty-connect/
 > Task :plenty-apps:commons:mergeReleaseGeneratedProguardFiles
 > Task :plenty-apps:commons:exportReleaseConsumerProguardFiles
 > Task :plenty-apps:commons:compressReleaseJavaRes
-> Task :plenty-apps:commons:bundleLibRuntimeToJarRelease
 > Task :plenty-apps:commons:bundleLibCompileToJarRelease
+> Task :plenty-apps:commons:bundleLibRuntimeToJarRelease
 
 > Task :app:compileFossReleaseKotlin
 w: file:///home/runner/work/plenty-notes/plenty-notes/.household/plenty-connect/android/app/src/main/kotlin/org/plentysoftware/connect/app/SignInActivity.kt:33:50 Unnecessary non-null assertion (!!) on a non-null receiver of type 'String'.
@@ -86,7 +87,7 @@ w: file:///home/runner/work/plenty-notes/plenty-notes/.household/plenty-connect/
 > Task :app:packageFossRelease
 > Task :app:createFossReleaseApkListingFileRedirect
 > Task :app:assembleFossRelease
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796345379224.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796348720679.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-notes/plenty-notes/.household/plenty-connect/android/build/reports/problems/problems-report.html
 
@@ -96,7 +97,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 3m 57s
+BUILD SUCCESSFUL in 3m 58s
 69 actionable tasks: 69 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 
@@ -106,8 +107,7 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 
 ## light
 
-- light: main screen: opened Holiday ideas. Noosa · Stradbroke. From Sam. just now
-- light: tab Notes, tab 1 of 3: opened Holiday ideas. Noosa · Stradbroke. From Sam. 1 minute ago
+- light: tab Notes, tab 1 of 3: opened Wi-Fi and alarm codes. Wi-Fi · Testers-Home / correct-horse. Household. just now
 - light: tab Folders, tab 2 of 3: opened Your notes are plain .md files kept inside Plenty Notes. Pick a folder of your own to open them in other apps or on a computer.. Change folder
 - Settings > Notes folder, Inside Plenty Notes: opened a new screen or dialog
 - Settings > Make it yours: opened a new screen or dialog
@@ -121,13 +121,13 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 - Settings > About Recycle bin: opened a new screen or dialog
 - Settings > Privacy and security: opened a new screen or dialog
 - Settings > Advanced: opened a new screen or dialog
-- Settings > Help: opened another app (com.android.chrome)
+- Settings > Help: **nothing happened**
 - Settings > About: opened a new screen or dialog
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_Df4SHdMe.", "removed", null], ["Work phone", "dev_ArJh-V0x.", "on", null], ["Google sdk_gphone64_x86_64", "dev__j5GHW_C.", "on", null]], "records": {"notes": {"dev_ArJh-V0x.": 1, "dev__j5GHW_C.": 1}}}
-- uninstalled and installed again: {"devices": [["Old Pixel", "dev_Df4SHdMe.", "removed", null], ["Work phone", "dev_ArJh-V0x.", "on", null], ["Google sdk_gphone64_x86_64", "dev__j5GHW_C.", "removed", "dev_6i7mLXvzYlSs"], ["Google sdk_gphone64_x86_64", "dev_6i7mLXvz.", "on", null]], "records": {"notes": {"dev_6i7mLXvz.": 1, "dev_ArJh-V0x.": 1}}}
-- left and joined again: {"devices": [["Old Pixel", "dev_Df4SHdMe.", "removed", null], ["Work phone", "dev_ArJh-V0x.", "on", null], ["Google sdk_gphone64_x86_64", "dev__j5GHW_C.", "removed", "dev_6i7mLXvzYlSs"], ["Google sdk_gphone64_x86_64", "dev_6i7mLXvz.", "on", null]], "records": {"notes": {"dev_6i7mLXvz.": 1, "dev_ArJh-V0x.": 1}}}
-1 problems
+- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_slXxaQJH.", "removed", null], ["Work phone", "dev_s8QKqBpD.", "on", null], ["Google sdk_gphone64_x86_64", "dev_2QaWG3Ou.", "on", null]], "records": {"notes": {"dev_2QaWG3Ou.": 1, "dev_s8QKqBpD.": 1}}}
+- uninstalled and installed again: {"devices": [["Old Pixel", "dev_slXxaQJH.", "removed", null], ["Work phone", "dev_s8QKqBpD.", "on", null], ["Google sdk_gphone64_x86_64", "dev_2QaWG3Ou.", "removed", "dev_GLsh_uTTA6ed"], ["Google sdk_gphone64_x86_64", "dev_GLsh_uTT.", "on", null]], "records": {"notes": {"dev_GLsh_uTT.": 1, "dev_s8QKqBpD.": 1}}}
+- left and joined again: {"devices": [["Old Pixel", "dev_slXxaQJH.", "removed", null], ["Work phone", "dev_s8QKqBpD.", "on", null], ["Google sdk_gphone64_x86_64", "dev_2QaWG3Ou.", "removed", "dev_GLsh_uTTA6ed"], ["Google sdk_gphone64_x86_64", "dev_GLsh_uTT.", "on", null]], "records": {"notes": {"dev_GLsh_uTT.": 1, "dev_s8QKqBpD.": 1}}}
+2 problems
 ```

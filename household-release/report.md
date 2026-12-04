@@ -36,13 +36,13 @@ light: main screen
 ![light: tab Notes, tab 1 of 3](shots/007-light-tab-notes-tab-1-of-3.png)  
 light: tab Notes, tab 1 of 3
 
-![light: tab Notes, tab 1 of 3: Holiday ideas. Noosa · Stradbroke. From Sam. just now](shots/008-light-tab-notes-tab-1-of-3-holiday-ideas-noosa-stradbroke-fr.png)  
-light: tab Notes, tab 1 of 3: Holiday ideas. Noosa · Stradbroke. From Sam. just now
+![light: tab Notes, tab 1 of 3: Wi-Fi and alarm codes. Wi-Fi · Testers-Home / correct-horse. Household. just now](shots/008-light-tab-notes-tab-1-of-3-wi-fi-and-alarm-codes-wi-fi-teste.png)  
+light: tab Notes, tab 1 of 3: Wi-Fi and alarm codes. Wi-Fi · Testers-Home / correct-horse. Household. just now
 
-- light: tab Notes, tab 1 of 3: opened Holiday ideas. Noosa · Stradbroke. From Sam. just now
+- light: tab Notes, tab 1 of 3: opened Wi-Fi and alarm codes. Wi-Fi · Testers-Home / correct-horse. Household. just now
 
-![light: tab Notes, tab 1 of 3: Holiday ideas. Noosa · Stradbroke. From Sam. just now > Show formatted (changed)](shots/009-light-tab-notes-tab-1-of-3-holiday-ideas-noosa-stradbroke-fr.png)  
-light: tab Notes, tab 1 of 3: Holiday ideas. Noosa · Stradbroke. From Sam. just now > Show formatted (changed)
+![light: tab Notes, tab 1 of 3: Wi-Fi and alarm codes. Wi-Fi · Testers-Home / correct-horse. Household. just now > Show formatted (changed)](shots/009-light-tab-notes-tab-1-of-3-wi-fi-and-alarm-codes-wi-fi-teste.png)  
+light: tab Notes, tab 1 of 3: Wi-Fi and alarm codes. Wi-Fi · Testers-Home / correct-horse. Household. just now > Show formatted (changed)
 
 ![light: tab Folders, tab 2 of 3](shots/010-light-tab-folders-tab-2-of-3.png)  
 light: tab Folders, tab 2 of 3
@@ -129,7 +129,7 @@ Settings > About
 ## Scenarios (checked on the server)
 
 
-- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_CIT49Cjt.", "removed", null], ["Work phone", "dev_G9ft9B81.", "on", null], ["Google sdk_gphone64_x86_64", "dev_cr-9lnU4.", "on", null]], "records": {"notes": {"dev_G9ft9B81.": 1, "dev_cr-9lnU4.": 1}}}
+- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_72WMJVfG.", "removed", null], ["Work phone", "dev_jwuyoOTT.", "on", null], ["Google sdk_gphone64_x86_64", "dev_Tj2jBsnl.", "on", null]], "records": {"notes": {"dev_Tj2jBsnl.": 1, "dev_jwuyoOTT.": 1}}}
 
 ![reinstalled: first open 1](shots/027-reinstalled-first-open-1.png)  
 reinstalled: first open 1
@@ -146,7 +146,7 @@ reinstalled: after Use Plenty Connect
 ![reinstalled: first open 4](shots/031-reinstalled-first-open-4.png)  
 reinstalled: first open 4
 
-- uninstalled and installed again: {"devices": [["Old Pixel", "dev_CIT49Cjt.", "removed", null], ["Work phone", "dev_G9ft9B81.", "on", null], ["Google sdk_gphone64_x86_64", "dev_cr-9lnU4.", "removed", "dev_W4XObSuL5RYj"], ["Google sdk_gphone64_x86_64", "dev_W4XObSuL.", "on", null]], "records": {"notes": {"dev_G9ft9B81.": 1, "dev_W4XObSuL.": 1}}}
+- uninstalled and installed again: {"devices": [["Old Pixel", "dev_72WMJVfG.", "removed", null], ["Work phone", "dev_jwuyoOTT.", "on", null], ["Google sdk_gphone64_x86_64", "dev_Tj2jBsnl.", "removed", "dev_Lj9O6FCEMYmO"], ["Google sdk_gphone64_x86_64", "dev_Lj9O6FCE.", "on", null]], "records": {"notes": {"dev_Lj9O6FCE.": 1, "dev_jwuyoOTT.": 1}}}
 
 ![reinstalled: main screen](shots/032-reinstalled-main-screen.png)  
 reinstalled: main screen
@@ -157,7 +157,7 @@ Plenty Connect page
 ![left Plenty Connect](shots/034-left-plenty-connect.png)  
 left Plenty Connect
 
-- left and joined again: {"devices": [["Old Pixel", "dev_CIT49Cjt.", "removed", null], ["Work phone", "dev_G9ft9B81.", "on", null], ["Google sdk_gphone64_x86_64", "dev_cr-9lnU4.", "removed", "dev_W4XObSuL5RYj"], ["Google sdk_gphone64_x86_64", "dev_W4XObSuL.", "on", null]], "records": {"notes": {"dev_G9ft9B81.": 1, "dev_W4XObSuL.": 1}}}
+- left and joined again: {"devices": [["Old Pixel", "dev_72WMJVfG.", "removed", null], ["Work phone", "dev_jwuyoOTT.", "on", null], ["Google sdk_gphone64_x86_64", "dev_Tj2jBsnl.", "removed", "dev_Lj9O6FCEMYmO"], ["Google sdk_gphone64_x86_64", "dev_Lj9O6FCE.", "on", null]], "records": {"notes": {"dev_Lj9O6FCE.": 1, "dev_jwuyoOTT.": 1}}}
 # The test household
 
 - Declan (admin): the app on the emulator joins as him.
@@ -174,5 +174,5 @@ left Plenty Connect
 ## Server log
 ```
 plenty-connect: not set up yet. Open the web page and use this setup code: TEST-HOUS-EHLD
-Plenty Connect 0.12.0 on port 8787, data in /tmp/household-uVUBo0
+Plenty Connect 0.12.0 on port 8787, data in /tmp/household-c68hZS
 ```

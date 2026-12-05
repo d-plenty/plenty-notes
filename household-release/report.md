@@ -36,13 +36,13 @@ light: main screen
 ![light: tab Notes, tab 1 of 3](shots/007-light-tab-notes-tab-1-of-3.png)  
 light: tab Notes, tab 1 of 3
 
-![light: tab Notes, tab 1 of 3: Wi-Fi and alarm codes. Wi-Fi · Testers-Home / correct-horse. Household. just now](shots/008-light-tab-notes-tab-1-of-3-wi-fi-and-alarm-codes-wi-fi-teste.png)  
-light: tab Notes, tab 1 of 3: Wi-Fi and alarm codes. Wi-Fi · Testers-Home / correct-horse. Household. just now
+![light: tab Notes, tab 1 of 3: Holiday ideas. Noosa · Stradbroke. From Sam. just now](shots/008-light-tab-notes-tab-1-of-3-holiday-ideas-noosa-stradbroke-fr.png)  
+light: tab Notes, tab 1 of 3: Holiday ideas. Noosa · Stradbroke. From Sam. just now
 
-- light: tab Notes, tab 1 of 3: opened Wi-Fi and alarm codes. Wi-Fi · Testers-Home / correct-horse. Household. just now
+- light: tab Notes, tab 1 of 3: opened Holiday ideas. Noosa · Stradbroke. From Sam. just now
 
-![light: tab Notes, tab 1 of 3: Wi-Fi and alarm codes. Wi-Fi · Testers-Home / correct-horse. Household. just now > Show formatted (changed)](shots/009-light-tab-notes-tab-1-of-3-wi-fi-and-alarm-codes-wi-fi-teste.png)  
-light: tab Notes, tab 1 of 3: Wi-Fi and alarm codes. Wi-Fi · Testers-Home / correct-horse. Household. just now > Show formatted (changed)
+![light: tab Notes, tab 1 of 3: Holiday ideas. Noosa · Stradbroke. From Sam. just now > Show formatted (changed)](shots/009-light-tab-notes-tab-1-of-3-holiday-ideas-noosa-stradbroke-fr.png)  
+light: tab Notes, tab 1 of 3: Holiday ideas. Noosa · Stradbroke. From Sam. just now > Show formatted (changed)
 
 ![light: tab Folders, tab 2 of 3](shots/010-light-tab-folders-tab-2-of-3.png)  
 light: tab Folders, tab 2 of 3
@@ -63,64 +63,69 @@ Settings > Notes folder, Inside Plenty Notes
 
 - Settings > Notes folder, Inside Plenty Notes: opened a new screen or dialog
 
-![Settings > Make it yours](shots/015-settings-make-it-yours.png)  
+![Settings > Templates](shots/015-settings-templates.png)  
+Settings > Templates
+
+- Settings > Templates: opened a new screen or dialog
+
+![Settings > About Templates](shots/016-settings-about-templates.png)  
+Settings > About Templates
+
+- Settings > About Templates: opened a new screen or dialog
+
+![Settings > Make it yours](shots/017-settings-make-it-yours.png)  
 Settings > Make it yours
 
 - Settings > Make it yours: opened a new screen or dialog
 
-![Settings > Accessibility](shots/016-settings-accessibility.png)  
+![Settings > Accessibility](shots/018-settings-accessibility.png)  
 Settings > Accessibility
 
 - Settings > Accessibility: opened a new screen or dialog
 
-![Settings > Language and region](shots/017-settings-language-and-region.png)  
+![Settings > Language and region](shots/019-settings-language-and-region.png)  
 Settings > Language and region
 
 - Settings > Language and region: opened a new screen or dialog
 
-![Settings > Plenty Connect](shots/018-settings-plenty-connect.png)  
+![Settings > Plenty Connect](shots/020-settings-plenty-connect.png)  
 Settings > Plenty Connect
 
 - Settings > Plenty Connect: opened a new screen or dialog
 
-![Settings > Other ways to sync](shots/019-settings-other-ways-to-sync.png)  
+![Settings > Other ways to sync](shots/021-settings-other-ways-to-sync.png)  
 Settings > Other ways to sync
 
 - Settings > Other ways to sync: opened a new screen or dialog
 
-![Settings > Your data](shots/020-settings-your-data.png)  
+![Settings > Your data](shots/022-settings-your-data.png)  
 Settings > Your data
 
 - Settings > Your data: opened a new screen or dialog
 
-![Settings > Backups](shots/021-settings-backups.png)  
-Settings > Backups
-
-- Settings > Backups: opened a new screen or dialog
-
-![Settings > Recycle bin](shots/022-settings-recycle-bin.png)  
+![Settings > Recycle bin](shots/023-settings-recycle-bin.png)  
 Settings > Recycle bin
 
 - Settings > Recycle bin: opened a new screen or dialog
 
-![Settings > About Recycle bin](shots/023-settings-about-recycle-bin.png)  
+![Settings > About Recycle bin](shots/024-settings-about-recycle-bin.png)  
 Settings > About Recycle bin
 
 - Settings > About Recycle bin: opened a new screen or dialog
 
-![Settings > Privacy and security](shots/024-settings-privacy-and-security.png)  
+![Settings > Privacy and security](shots/025-settings-privacy-and-security.png)  
 Settings > Privacy and security
 
 - Settings > Privacy and security: opened a new screen or dialog
 
-![Settings > Advanced](shots/025-settings-advanced.png)  
+![Settings > Advanced](shots/026-settings-advanced.png)  
 Settings > Advanced
 
 - Settings > Advanced: opened a new screen or dialog
 
 - Settings > Help: opened another app (com.android.chrome)
 
-![Settings > About](shots/026-settings-about.png)  
+![Settings > About](shots/027-settings-about.png)  
 Settings > About
 
 - Settings > About: opened a new screen or dialog
@@ -129,35 +134,35 @@ Settings > About
 ## Scenarios (checked on the server)
 
 
-- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_dulAOFIn.", "removed", null], ["Work phone", "dev_5rZfmdlB.", "on", null], ["Google sdk_gphone64_x86_64", "dev_urvJ788-.", "on", null]], "records": {"notes": {"dev_5rZfmdlB.": 1, "dev_urvJ788-.": 1}}}
+- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_CZakvJFj.", "removed", null], ["Work phone", "dev_5HrZpucw.", "on", null], ["Google sdk_gphone64_x86_64", "dev_CFUKL5ef.", "on", null]], "records": {"notes": {"dev_5HrZpucw.": 1, "dev_CFUKL5ef.": 1}}}
 
-![reinstalled: first open 1](shots/027-reinstalled-first-open-1.png)  
+![reinstalled: first open 1](shots/028-reinstalled-first-open-1.png)  
 reinstalled: first open 1
 
-![reinstalled: first open 2](shots/028-reinstalled-first-open-2.png)  
+![reinstalled: first open 2](shots/029-reinstalled-first-open-2.png)  
 reinstalled: first open 2
 
-![reinstalled: first open 3](shots/029-reinstalled-first-open-3.png)  
+![reinstalled: first open 3](shots/030-reinstalled-first-open-3.png)  
 reinstalled: first open 3
 
-![reinstalled: after Use Plenty Connect](shots/030-reinstalled-after-use-plenty-connect.png)  
+![reinstalled: after Use Plenty Connect](shots/031-reinstalled-after-use-plenty-connect.png)  
 reinstalled: after Use Plenty Connect
 
-![reinstalled: first open 4](shots/031-reinstalled-first-open-4.png)  
+![reinstalled: first open 4](shots/032-reinstalled-first-open-4.png)  
 reinstalled: first open 4
 
-- uninstalled and installed again: {"devices": [["Old Pixel", "dev_dulAOFIn.", "removed", null], ["Work phone", "dev_5rZfmdlB.", "on", null], ["Google sdk_gphone64_x86_64", "dev_urvJ788-.", "removed", "dev_UwaTD35zISP6"], ["Google sdk_gphone64_x86_64", "dev_UwaTD35z.", "on", null]], "records": {"notes": {"dev_5rZfmdlB.": 1, "dev_UwaTD35z.": 1}}}
+- uninstalled and installed again: {"devices": [["Old Pixel", "dev_CZakvJFj.", "removed", null], ["Work phone", "dev_5HrZpucw.", "on", null], ["Google sdk_gphone64_x86_64", "dev_CFUKL5ef.", "removed", "dev_vSTXZqe9EYDy"], ["Google sdk_gphone64_x86_64", "dev_vSTXZqe9.", "on", null]], "records": {"notes": {"dev_5HrZpucw.": 1, "dev_vSTXZqe9.": 1}}}
 
-![reinstalled: main screen](shots/032-reinstalled-main-screen.png)  
+![reinstalled: main screen](shots/033-reinstalled-main-screen.png)  
 reinstalled: main screen
 
-![Plenty Connect page](shots/033-plenty-connect-page.png)  
+![Plenty Connect page](shots/034-plenty-connect-page.png)  
 Plenty Connect page
 
-![left Plenty Connect](shots/034-left-plenty-connect.png)  
+![left Plenty Connect](shots/035-left-plenty-connect.png)  
 left Plenty Connect
 
-- left and joined again: {"devices": [["Old Pixel", "dev_dulAOFIn.", "removed", null], ["Work phone", "dev_5rZfmdlB.", "on", null], ["Google sdk_gphone64_x86_64", "dev_urvJ788-.", "removed", "dev_UwaTD35zISP6"], ["Google sdk_gphone64_x86_64", "dev_UwaTD35z.", "on", null]], "records": {"notes": {"dev_5rZfmdlB.": 1, "dev_UwaTD35z.": 1}}}
+- left and joined again: {"devices": [["Old Pixel", "dev_CZakvJFj.", "removed", null], ["Work phone", "dev_5HrZpucw.", "on", null], ["Google sdk_gphone64_x86_64", "dev_CFUKL5ef.", "removed", "dev_vSTXZqe9EYDy"], ["Google sdk_gphone64_x86_64", "dev_vSTXZqe9.", "on", null]], "records": {"notes": {"dev_5HrZpucw.": 1, "dev_vSTXZqe9.": 1}}}
 # The test household
 
 - Declan (admin): the app on the emulator joins as him.
@@ -168,11 +173,11 @@ left Plenty Connect
 - Declan's old phone (removed from the server): one of each thing for every app, "From your old phone (…)". They must come back.
 - Declan's work phone (still on the server): one of each, "From your other phone (…)". They stay that phone's.
 - Recordings (with their audio): one from the old phone, one from the work phone, and "Sam's voice memo" shared with Declan, view only.
-- Recipes: a meal on the plan with each recipe. Files: Declan's settings with two clouds, from the old phone.
+- Recipes: a meal on the plan with each recipe. Warranty: a warranty. Plants: a home with a plant in it. Files: Declan's settings with two clouds, from the old phone.
 - Talk: a contact, a call and a text from each phone (and the same for Contacts, Phone and Messages on their own).
 
 ## Server log
 ```
 plenty-connect: not set up yet. Open the web page and use this setup code: TEST-HOUS-EHLD
-Plenty Connect 0.16.0 on port 8787, data in /tmp/household-KX1a0R
+Plenty Connect 0.16.0 on port 8787, data in /tmp/household-AHgb2p
 ```

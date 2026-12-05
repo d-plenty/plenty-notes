@@ -1,9 +1,9 @@
 # household: success
 
-- commit: 6ea45ab4080a6549c4bf4f72ca52ebbe817e1fa4
+- commit: ec3e3ba41a804cd2d771eb4f71c21712522a8834
 - ref: main
-- run: https://github.com/plentysoftware/plenty-notes/actions/runs/47450322112
-- time: 2026-12-05T00:15:25Z
+- run: https://github.com/plentysoftware/plenty-notes/actions/runs/47495655258
+- time: 2026-12-05T08:24:47Z
 
 ## Errors
 ```
@@ -80,7 +80,7 @@ w: file:///home/runner/work/plenty-notes/plenty-notes/.household/plenty-connect/
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796428995302.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796458372284.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-notes/plenty-notes/.household/plenty-connect/android/build/reports/problems/problems-report.html
 
@@ -90,7 +90,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 2m 16s
+BUILD SUCCESSFUL in 2m 20s
 62 actionable tasks: 62 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 /home/runner/work/plenty-notes/plenty-notes/.household/plenty-apps/tools/screens.py:505: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
@@ -107,7 +107,7 @@ Screen: normal, 1080x2400
 
 ## light
 
-- light: tab Notes, tab 1 of 3: opened Holiday ideas. Noosa · Stradbroke. From Sam. 1 minute ago
+- light: tab Notes, tab 1 of 3: opened Holiday ideas. Noosa · Stradbroke. From Sam. just now
 - light: tab Folders, tab 2 of 3: opened Your notes are plain .md files kept inside Plenty Notes. Pick a folder of your own to open them in other apps or on a computer.. Change folder
 - Settings > Notes folder, Inside Plenty Notes: opened a new screen or dialog
 - Settings > Make it yours: opened a new screen or dialog
@@ -126,8 +126,8 @@ Screen: normal, 1080x2400
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_fHrhTcNR.", "removed", null], ["Work phone", "dev_T_-ccRL6.", "on", null], ["Google sdk_gphone64_x86_64", "dev_YgnPMzYJ.", "on", null]], "records": {"notes": {"dev_T_-ccRL6.": 1, "dev_YgnPMzYJ.": 1}}}
-- uninstalled and installed again: {"devices": [["Old Pixel", "dev_fHrhTcNR.", "removed", null], ["Work phone", "dev_T_-ccRL6.", "on", null], ["Google sdk_gphone64_x86_64", "dev_YgnPMzYJ.", "removed", "dev_x6Ncxdw7MZcW"], ["Google sdk_gphone64_x86_64", "dev_x6Ncxdw7.", "on", null]], "records": {"notes": {"dev_T_-ccRL6.": 1, "dev_x6Ncxdw7.": 1}}}
-- left and joined again: {"devices": [["Old Pixel", "dev_fHrhTcNR.", "removed", null], ["Work phone", "dev_T_-ccRL6.", "on", null], ["Google sdk_gphone64_x86_64", "dev_YgnPMzYJ.", "removed", "dev_x6Ncxdw7MZcW"], ["Google sdk_gphone64_x86_64", "dev_x6Ncxdw7.", "on", null]], "records": {"notes": {"dev_T_-ccRL6.": 1, "dev_x6Ncxdw7.": 1}}}
+- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_5VYkEwfh.", "removed", null], ["Work phone", "dev_4X5mSJkh.", "on", null], ["Google sdk_gphone64_x86_64", "dev_K1QsRBm1.", "on", null]], "records": {"notes": {"dev_4X5mSJkh.": 1, "dev_K1QsRBm1.": 1}}}
+- uninstalled and installed again: {"devices": [["Old Pixel", "dev_5VYkEwfh.", "removed", null], ["Work phone", "dev_4X5mSJkh.", "on", null], ["Google sdk_gphone64_x86_64", "dev_K1QsRBm1.", "removed", "dev_egfXoDG1GWro"], ["Google sdk_gphone64_x86_64", "dev_egfXoDG1.", "on", null]], "records": {"notes": {"dev_4X5mSJkh.": 1, "dev_egfXoDG1.": 1}}}
+- left and joined again: {"devices": [["Old Pixel", "dev_5VYkEwfh.", "removed", null], ["Work phone", "dev_4X5mSJkh.", "on", null], ["Google sdk_gphone64_x86_64", "dev_K1QsRBm1.", "removed", "dev_egfXoDG1GWro"], ["Google sdk_gphone64_x86_64", "dev_egfXoDG1.", "on", null]], "records": {"notes": {"dev_4X5mSJkh.": 1, "dev_egfXoDG1.": 1}}}
 0 problems
 ```

@@ -1,9 +1,9 @@
 # household-release: success
 
-- commit: d289eda9b0fa4fe01ccf33b77233726040f3ea0d
+- commit: 6ea45ab4080a6549c4bf4f72ca52ebbe817e1fa4
 - ref: main
-- run: https://github.com/plentysoftware/plenty-notes/actions/runs/47339437960
-- time: 2026-12-04T13:16:50Z
+- run: https://github.com/plentysoftware/plenty-notes/actions/runs/47450322112
+- time: 2026-12-05T00:23:28Z
 
 ## Errors
 ```
@@ -62,11 +62,11 @@ w: file:///home/runner/work/plenty-notes/plenty-notes/.household/plenty-connect/
 > Task :plenty-apps:commons:mergeReleaseGeneratedProguardFiles
 > Task :plenty-apps:commons:exportReleaseConsumerProguardFiles
 > Task :plenty-apps:commons:compressReleaseJavaRes
-> Task :plenty-apps:commons:bundleLibRuntimeToJarRelease
 > Task :plenty-apps:commons:bundleLibCompileToJarRelease
+> Task :plenty-apps:commons:bundleLibRuntimeToJarRelease
 
 > Task :app:compileFossReleaseKotlin
-w: file:///home/runner/work/plenty-notes/plenty-notes/.household/plenty-connect/android/app/src/main/kotlin/org/plentysoftware/connect/app/SignInActivity.kt:33:50 Unnecessary non-null assertion (!!) on a non-null receiver of type 'String'.
+w: file:///home/runner/work/plenty-notes/plenty-notes/.household/plenty-connect/android/app/src/main/kotlin/org/plentysoftware/connect/app/SignInActivity.kt:35:50 Unnecessary non-null assertion (!!) on a non-null receiver of type 'String'.
 
 > Task :app:compileFossReleaseJavaWithJavac
 > Task :app:mergeFossReleaseGeneratedProguardFiles
@@ -80,7 +80,7 @@ w: file:///home/runner/work/plenty-notes/plenty-notes/.household/plenty-connect/
 > Task :app:packageFossRelease
 > Task :app:createFossReleaseApkListingFileRedirect
 > Task :app:assembleFossRelease
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796389441181.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796429397657.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-notes/plenty-notes/.household/plenty-connect/android/build/reports/problems/problems-report.html
 
@@ -90,7 +90,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 3m 13s
+BUILD SUCCESSFUL in 3m 57s
 69 actionable tasks: 69 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 /home/runner/work/plenty-notes/plenty-notes/.household/plenty-apps/tools/screens.py:505: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
@@ -107,7 +107,7 @@ Screen: normal, 1080x2400
 
 ## light
 
-- light: tab Notes, tab 1 of 3: opened Wi-Fi and alarm codes. Wi-Fi · Testers-Home / correct-horse. Household. just now
+- light: tab Notes, tab 1 of 3: opened Holiday ideas. Noosa · Stradbroke. From Sam. just now
 - light: tab Folders, tab 2 of 3: opened Your notes are plain .md files kept inside Plenty Notes. Pick a folder of your own to open them in other apps or on a computer.. Change folder
 - Settings > Notes folder, Inside Plenty Notes: opened a new screen or dialog
 - Settings > Make it yours: opened a new screen or dialog
@@ -126,8 +126,8 @@ Screen: normal, 1080x2400
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_72WMJVfG.", "removed", null], ["Work phone", "dev_jwuyoOTT.", "on", null], ["Google sdk_gphone64_x86_64", "dev_Tj2jBsnl.", "on", null]], "records": {"notes": {"dev_Tj2jBsnl.": 1, "dev_jwuyoOTT.": 1}}}
-- uninstalled and installed again: {"devices": [["Old Pixel", "dev_72WMJVfG.", "removed", null], ["Work phone", "dev_jwuyoOTT.", "on", null], ["Google sdk_gphone64_x86_64", "dev_Tj2jBsnl.", "removed", "dev_Lj9O6FCEMYmO"], ["Google sdk_gphone64_x86_64", "dev_Lj9O6FCE.", "on", null]], "records": {"notes": {"dev_Lj9O6FCE.": 1, "dev_jwuyoOTT.": 1}}}
-- left and joined again: {"devices": [["Old Pixel", "dev_72WMJVfG.", "removed", null], ["Work phone", "dev_jwuyoOTT.", "on", null], ["Google sdk_gphone64_x86_64", "dev_Tj2jBsnl.", "removed", "dev_Lj9O6FCEMYmO"], ["Google sdk_gphone64_x86_64", "dev_Lj9O6FCE.", "on", null]], "records": {"notes": {"dev_Lj9O6FCE.": 1, "dev_jwuyoOTT.": 1}}}
+- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_DuD7I_al.", "removed", null], ["Work phone", "dev_myNyRaSk.", "on", null], ["Google sdk_gphone64_x86_64", "dev_OIEie3gZ.", "on", null]], "records": {"notes": {"dev_OIEie3gZ.": 1, "dev_myNyRaSk.": 1}}}
+- uninstalled and installed again: {"devices": [["Old Pixel", "dev_DuD7I_al.", "removed", null], ["Work phone", "dev_myNyRaSk.", "on", null], ["Google sdk_gphone64_x86_64", "dev_OIEie3gZ.", "removed", "dev_GlHKbXqzI98L"], ["Google sdk_gphone64_x86_64", "dev_GlHKbXqz.", "on", null]], "records": {"notes": {"dev_GlHKbXqz.": 1, "dev_myNyRaSk.": 1}}}
+- left and joined again: {"devices": [["Old Pixel", "dev_DuD7I_al.", "removed", null], ["Work phone", "dev_myNyRaSk.", "on", null], ["Google sdk_gphone64_x86_64", "dev_OIEie3gZ.", "removed", "dev_GlHKbXqzI98L"], ["Google sdk_gphone64_x86_64", "dev_GlHKbXqz.", "on", null]], "records": {"notes": {"dev_GlHKbXqz.": 1, "dev_myNyRaSk.": 1}}}
 0 problems
 ```

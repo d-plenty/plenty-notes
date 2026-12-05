@@ -1,9 +1,9 @@
 # household: success
 
-- commit: d289eda9b0fa4fe01ccf33b77233726040f3ea0d
+- commit: 6ea45ab4080a6549c4bf4f72ca52ebbe817e1fa4
 - ref: main
-- run: https://github.com/plentysoftware/plenty-notes/actions/runs/47339437960
-- time: 2026-12-04T13:18:12Z
+- run: https://github.com/plentysoftware/plenty-notes/actions/runs/47450322112
+- time: 2026-12-05T00:15:25Z
 
 ## Errors
 ```
@@ -69,7 +69,7 @@ w: file:///home/runner/work/plenty-notes/plenty-notes/.household/plenty-connect/
 > Task :plenty-apps:commons:bundleLibRuntimeToDirDebug
 
 > Task :app:compileFossDebugKotlin
-w: file:///home/runner/work/plenty-notes/plenty-notes/.household/plenty-connect/android/app/src/main/kotlin/org/plentysoftware/connect/app/SignInActivity.kt:33:50 Unnecessary non-null assertion (!!) on a non-null receiver of type 'String'.
+w: file:///home/runner/work/plenty-notes/plenty-notes/.household/plenty-connect/android/app/src/main/kotlin/org/plentysoftware/connect/app/SignInActivity.kt:35:50 Unnecessary non-null assertion (!!) on a non-null receiver of type 'String'.
 
 > Task :app:compileFossDebugJavaWithJavac
 > Task :app:compressFossDebugJavaRes
@@ -80,7 +80,7 @@ w: file:///home/runner/work/plenty-notes/plenty-notes/.household/plenty-connect/
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796389556572.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796428995302.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-notes/plenty-notes/.household/plenty-connect/android/build/reports/problems/problems-report.html
 
@@ -107,7 +107,7 @@ Screen: normal, 1080x2400
 
 ## light
 
-- light: tab Notes, tab 1 of 3: opened Holiday ideas. Noosa · Stradbroke. From Sam. just now
+- light: tab Notes, tab 1 of 3: opened Holiday ideas. Noosa · Stradbroke. From Sam. 1 minute ago
 - light: tab Folders, tab 2 of 3: opened Your notes are plain .md files kept inside Plenty Notes. Pick a folder of your own to open them in other apps or on a computer.. Change folder
 - Settings > Notes folder, Inside Plenty Notes: opened a new screen or dialog
 - Settings > Make it yours: opened a new screen or dialog
@@ -126,8 +126,8 @@ Screen: normal, 1080x2400
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_DBWYIL10.", "removed", null], ["Work phone", "dev_W37PfhjT.", "on", null], ["Google sdk_gphone64_x86_64", "dev_bLHgA55h.", "on", null]], "records": {"notes": {"dev_W37PfhjT.": 1, "dev_bLHgA55h.": 1}}}
-- uninstalled and installed again: {"devices": [["Old Pixel", "dev_DBWYIL10.", "removed", null], ["Work phone", "dev_W37PfhjT.", "on", null], ["Google sdk_gphone64_x86_64", "dev_bLHgA55h.", "removed", "dev_6t5tlakIujBi"], ["Google sdk_gphone64_x86_64", "dev_6t5tlakI.", "on", null]], "records": {"notes": {"dev_6t5tlakI.": 1, "dev_W37PfhjT.": 1}}}
-- left and joined again: {"devices": [["Old Pixel", "dev_DBWYIL10.", "removed", null], ["Work phone", "dev_W37PfhjT.", "on", null], ["Google sdk_gphone64_x86_64", "dev_bLHgA55h.", "removed", "dev_6t5tlakIujBi"], ["Google sdk_gphone64_x86_64", "dev_6t5tlakI.", "on", null]], "records": {"notes": {"dev_6t5tlakI.": 1, "dev_W37PfhjT.": 1}}}
+- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_fHrhTcNR.", "removed", null], ["Work phone", "dev_T_-ccRL6.", "on", null], ["Google sdk_gphone64_x86_64", "dev_YgnPMzYJ.", "on", null]], "records": {"notes": {"dev_T_-ccRL6.": 1, "dev_YgnPMzYJ.": 1}}}
+- uninstalled and installed again: {"devices": [["Old Pixel", "dev_fHrhTcNR.", "removed", null], ["Work phone", "dev_T_-ccRL6.", "on", null], ["Google sdk_gphone64_x86_64", "dev_YgnPMzYJ.", "removed", "dev_x6Ncxdw7MZcW"], ["Google sdk_gphone64_x86_64", "dev_x6Ncxdw7.", "on", null]], "records": {"notes": {"dev_T_-ccRL6.": 1, "dev_x6Ncxdw7.": 1}}}
+- left and joined again: {"devices": [["Old Pixel", "dev_fHrhTcNR.", "removed", null], ["Work phone", "dev_T_-ccRL6.", "on", null], ["Google sdk_gphone64_x86_64", "dev_YgnPMzYJ.", "removed", "dev_x6Ncxdw7MZcW"], ["Google sdk_gphone64_x86_64", "dev_x6Ncxdw7.", "on", null]], "records": {"notes": {"dev_T_-ccRL6.": 1, "dev_x6Ncxdw7.": 1}}}
 0 problems
 ```
